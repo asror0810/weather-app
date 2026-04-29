@@ -32,6 +32,10 @@ form input{
     color: black;
     left: 18%;
 }
+form input::placeholder{
+    color: black;
+    padding-left: 20px;
+}
 form button{
     width:12%;
     overflow: hidden;
@@ -42,6 +46,11 @@ form button{
     position: absolute;
     top: 10%;
     left: 80%; 
+}
+form button:hover{
+    background-color: rgb(180, 181, 181);
+    color: black;
+    cursor: pointer;
 }
 .img{
     background-color: blue;
@@ -94,7 +103,7 @@ form button{
     .img{
         top: 30%;
         left: 40%;
-    }
+    } 
     #data{
         top: 60%;
         left: 40%;
